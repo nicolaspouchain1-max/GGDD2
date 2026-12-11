@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct ZigZagWalkApp: App {
+struct GGDD: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
