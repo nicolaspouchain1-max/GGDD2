@@ -20,8 +20,8 @@ jobs:
       - name: Compiler (sans signature)
         run: |
           xcodebuild \
-            -project ZigZagWalk.xcodeproj \
-            -scheme ZigZagWalk \
+            -project GGDD.xcodeproj \
+            -scheme GGDD \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
@@ -33,8 +33,8 @@ jobs:
       - name: Créer l'IPA
         run: |
           mkdir -p Payload
-          cp -R build/Build/Products/Release-iphoneos/ZigZagWalk.app Payload/
-          zip -qr ZigZagWalk.ipa Payload
+          cp -R build/Build/Products/Release-iphoneos/GGDD.app Payload/
+          zip -qr GGDD.ipa Payload
 
       - name: Publier l'IPA
         uses: actions/upload-artifact@v4
