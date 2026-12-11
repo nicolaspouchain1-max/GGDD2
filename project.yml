@@ -1,0 +1,29 @@
+name: GGDD
+options:
+  bundleIdPrefix: com.ggdd
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  GGDD:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: GGDD
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSLocationWhenInUseUsageDescription: "GGDD utilise votre position pour calculer votre parcours à pied."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ggdd.app
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
